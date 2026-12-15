@@ -35,8 +35,9 @@ const imageSize = (file) => {
   throw new Error(`No image size found in ${file}`);
 };
 
-test('every local href/src points to a file that exists', () => {
-  const local = [...attrValues('href'), ...attrValues('src')]
+test('every local href/src/srcset points to a file that exists', () => {
+  const srcsets = attrValues('srcset').flatMap((v) => v.split(',').map((c) => c.trim().split(/\s+/)[0]));
+  const local = [...attrValues('href'), ...attrValues('src'), ...srcsets]
     .filter((v) => v && !/^(https?:|mailto:|tel:|#|data:)/.test(v));
   const missing = local.filter((v) => !existsSync(join(ROOT, decodeURI(v.split(/[?#]/)[0]))));
 
