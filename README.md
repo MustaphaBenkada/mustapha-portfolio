@@ -49,3 +49,16 @@ Your site will be live at:
 - Interactions: `assets/js/main.js`
 - CV: `assets/cv/`
 - Project previews: `assets/img/projects/`
+
+## SEO
+
+- Meta, Open Graph, Twitter and JSON-LD tags live in the `<head>` of `index.html`.
+- `robots.txt` and `sitemap.xml` sit at the root. Bump `<lastmod>` in the sitemap when the content changes.
+- Social preview image: `assets/img/og-image.jpg` (1200×630). To regenerate it after editing `tools/og-image.html`:
+
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars \
+  --allow-file-access-from-files --virtual-time-budget=5000 --window-size=1200,630 \
+  --screenshot="$PWD/og.png" "file://$PWD/tools/og-image.html"
+sips -s format jpeg -s formatOptions 85 og.png --out assets/img/og-image.jpg && rm og.png
+```

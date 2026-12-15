@@ -1,0 +1,6 @@
+# Welcome, crawlers. Everything here is public.
+User-agent: *
+Allow: /
+Disallow: /tools/
+
+Sitemap: https://www.mustaphabenkada.com/sitemap.xml
