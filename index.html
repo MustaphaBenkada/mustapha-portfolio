@@ -63,11 +63,10 @@
 }
 </script>
 
-<link rel="icon" type="image/png" href="assets/img/logo2.png">
-<link rel="apple-touch-icon" href="assets/img/logo2.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
@@ -80,9 +79,9 @@
     <a href="#home" class="nav-logo" aria-label="Mustapha Benkada">
       <img
         class="nav-logo-mark"
-        src="assets/img/logo2.png"
+        src="assets/img/logo-nav.png"
         alt="Mustapha Benkada"
-        width="72"
+        width="60"
         height="40"
       />
     </a>
@@ -118,12 +117,16 @@
   <section class="hero" id="home">
     <div class="hero-inner">
       <div class="hero-photo hero-anim">
-        <img
-          src="assets/img/mustapha2.jpg"
-          alt="Mustapha Benkada"
-          width="1000"
-          height="1000"
-        />
+        <picture>
+          <source srcset="assets/img/mustapha2-336.avif" type="image/avif" />
+          <img
+            src="assets/img/mustapha2-336.jpg"
+            alt="Mustapha Benkada"
+            width="336"
+            height="336"
+            fetchpriority="high"
+          />
+        </picture>
       </div>
       <span class="eyebrow glass hero-anim">
         <span class="eyebrow-dot"></span> Available for new opportunities
@@ -541,7 +544,10 @@
                   <div class="browser-url">aybank.com</div>
                 </div>
                 <div class="browser-viewport">
-                  <img src="assets/img/projects/aybank.jpg" alt="AYBANK website preview" loading="lazy" width="1280" height="800" />
+                  <picture>
+                    <source srcset="assets/img/projects/aybank.avif" type="image/avif" />
+                    <img src="assets/img/projects/aybank.jpg" alt="AYBANK website preview" loading="lazy" decoding="async" width="960" height="600" />
+                  </picture>
                 </div>
               </div>
               <span class="project-preview-cta">
@@ -567,7 +573,10 @@
                   <div class="browser-url">mileohotels.com</div>
                 </div>
                 <div class="browser-viewport">
-                  <img src="assets/img/projects/mileohotels.jpg" alt="Mileo The Palm website preview" loading="lazy" width="1280" height="800" />
+                  <picture>
+                    <source srcset="assets/img/projects/mileohotels.avif" type="image/avif" />
+                    <img src="assets/img/projects/mileohotels.jpg" alt="Mileo The Palm website preview" loading="lazy" decoding="async" width="960" height="600" />
+                  </picture>
                 </div>
               </div>
               <span class="project-preview-cta">
@@ -593,7 +602,10 @@
                   <div class="browser-url">milaya.homes</div>
                 </div>
                 <div class="browser-viewport">
-                  <img src="assets/img/projects/milaya.jpg" alt="Milaya Holiday Homes website preview" loading="lazy" width="1280" height="800" />
+                  <picture>
+                    <source srcset="assets/img/projects/milaya.avif" type="image/avif" />
+                    <img src="assets/img/projects/milaya.jpg" alt="Milaya Holiday Homes website preview" loading="lazy" decoding="async" width="960" height="600" />
+                  </picture>
                 </div>
               </div>
               <span class="project-preview-cta">
@@ -619,7 +631,10 @@
                   <div class="browser-url">zentory.io</div>
                 </div>
                 <div class="browser-viewport">
-                  <img src="assets/img/projects/zentory.jpg" alt="Zentory website preview" loading="lazy" width="1280" height="800" />
+                  <picture>
+                    <source srcset="assets/img/projects/zentory.avif" type="image/avif" />
+                    <img src="assets/img/projects/zentory.jpg" alt="Zentory website preview" loading="lazy" decoding="async" width="960" height="600" />
+                  </picture>
                 </div>
               </div>
               <span class="project-preview-cta">
@@ -645,7 +660,10 @@
                   <div class="browser-url">kahunas.io</div>
                 </div>
                 <div class="browser-viewport">
-                  <img src="assets/img/projects/kahunas.jpg" alt="Kahunas website preview" loading="lazy" width="1280" height="800" />
+                  <picture>
+                    <source srcset="assets/img/projects/kahunas.avif" type="image/avif" />
+                    <img src="assets/img/projects/kahunas.jpg" alt="Kahunas website preview" loading="lazy" decoding="async" width="960" height="600" />
+                  </picture>
                 </div>
               </div>
               <span class="project-preview-cta">
@@ -671,7 +689,10 @@
                   <div class="browser-url">skyloov.com</div>
                 </div>
                 <div class="browser-viewport browser-viewport--wide">
-                  <img src="assets/img/projects/skyloov.jpg" alt="Skyloov website preview" loading="lazy" width="1280" height="800" />
+                  <picture>
+                    <source srcset="assets/img/projects/skyloov.avif" type="image/avif" />
+                    <img src="assets/img/projects/skyloov.jpg" alt="Skyloov website preview" loading="lazy" decoding="async" width="960" height="600" />
+                  </picture>
                 </div>
               </div>
               <span class="project-preview-cta">
@@ -848,8 +869,8 @@
   <p>© <span id="year"></span> Mustapha Benkada.</p>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script src="assets/js/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>
