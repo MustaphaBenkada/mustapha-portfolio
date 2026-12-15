@@ -62,3 +62,9 @@ Your site will be live at:
   --screenshot="$PWD/og.png" "file://$PWD/tools/og-image.html"
 sips -s format jpeg -s formatOptions 85 og.png --out assets/img/og-image.jpg && rm og.png
 ```
+
+## Checks (Vercel CI)
+
+`npm test` runs static checks with Node's built-in test runner: local links and images exist, in-page anchors resolve, images have alt text, SEO/Open Graph tags, the social image size, JSON-LD, `robots.txt` and `sitemap.xml`.
+
+Vercel CI runs it on every push through Turborepo (`turbo.json`, task tagged `ci`). Locally: `npm install && npx turbo run test`.
